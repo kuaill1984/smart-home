@@ -154,19 +154,18 @@ export const UserServiceMock = {
   },
 
   // 登录
-  async login(params: { userName: string; password: string }) {
+  async login(params: { username: string; password: string }) {
     await delay(500)
 
     // 简单的模拟登录验证 - 支持登录组件中提供的默认账号密码
     const validCredentials = [
-      { userName: 'admin', password: 'admin123' },
-      { userName: 'Super', password: '123456' },
-      { userName: 'Admin', password: '123456' },
-      { userName: 'User', password: '123456' }
+      { username: 'admin', password: 'admin123' },
+      { username: 'manager', password: '123456' },
+      { username: 'user', password: '123456' }
     ]
 
     const isValid = validCredentials.some(
-      (cred) => cred.userName === params.userName && cred.password === params.password
+      (cred) => cred.username === params.username && cred.password === params.password
     )
 
     if (isValid) {

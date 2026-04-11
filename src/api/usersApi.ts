@@ -33,8 +33,11 @@ export class UserService {
     // 如果启用了Mock，则使用Mock数据，否则使用真实API
     if (apiConfig.enableMock && UserServiceMock) {
       return UserServiceMock.login(params).then((response: any) => {
-        // Mock服务已经直接返回了登录数据
-        return response
+        // Mock服务返回的是完整的API响应格式
+        if (response.code === 200 && response.data?.token) {
+          return response.data
+        }
+        throw new Error(response.message || '登录失败')
       })
     }
     
