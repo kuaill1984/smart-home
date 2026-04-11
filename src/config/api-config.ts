@@ -15,7 +15,7 @@ export interface ApiConfig {
    * 当不使用Mock数据时，请求将发送到该基础URL
    * 设置为'/api'，与后端API前缀保持一致
    */
-  baseUrl: '/api'
+  baseUrl: string
   
   /**
    * 请求超时时间（毫秒）
@@ -38,11 +38,11 @@ export interface ApiConfig {
  * 根据环境变量或本地设置进行配置
  */
 const apiConfig: ApiConfig = {
-  // 禁用Mock数据，使用真实后端API
-  enableMock: false,
+  // 根据环境变量决定是否启用Mock数据
+  enableMock: import.meta.env.VITE_API_ENABLE_MOCK === 'true',
   
   // API基础URL - 设为空字符串避免路径重复，因为Vite代理已处理/api前缀
-  baseUrl: '/api',
+  baseUrl: import.meta.env.VITE_API_URL || '/api',
   
   // 请求超时时间，默认为10秒
   timeout: import.meta.env.VITE_API_TIMEOUT ? parseInt(import.meta.env.VITE_API_TIMEOUT) : 10000,
