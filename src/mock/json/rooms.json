@@ -1,0 +1,137 @@
+{
+  "records": [
+    {
+      "id": "1",
+      "number": "8101",
+      "type": "标准间",
+      "price": 300,
+      "status": "free",
+      "checkInDate": null,
+      "checkOutDate": null,
+      "guestName": null,
+      "idCardNumber": null
+    },
+    {
+      "id": "2",
+      "number": "8102",
+      "type": "标准间",
+      "price": 300,
+      "status": "occupied",
+      "checkInDate": "2024-01-15",
+      "checkOutDate": "2024-01-20",
+      "guestName": "张三",
+      "idCardNumber": "110101199001011234"
+    },
+    {
+      "id": "3",
+      "number": "8103",
+      "type": "豪华间",
+      "price": 500,
+      "status": "dirty",
+      "checkInDate": null,
+      "checkOutDate": null,
+      "guestName": null,
+      "idCardNumber": null
+    },
+    {
+      "id": "4",
+      "number": "104",
+      "type": "标准间",
+      "price": 300,
+      "status": "maintenance",
+      "checkInDate": null,
+      "checkOutDate": null,
+      "guestName": null,
+      "idCardNumber": null
+    },
+    {
+      "id": "5",
+      "number": "201",
+      "type": "豪华间",
+      "price": 500,
+      "status": "occupied",
+      "checkInDate": "2024-01-18",
+      "checkOutDate": "2024-01-25",
+      "guestName": "李四",
+      "idCardNumber": "110101199001012345"
+    },
+    {
+      "id": "6",
+      "number": "202",
+      "type": "总统房",
+      "price": 800,
+      "status": "free",
+      "checkInDate": null,
+      "checkOutDate": null,
+      "guestName": null,
+      "idCardNumber": null
+    },
+    {
+      "id": "7",
+      "number": "203",
+      "type": "标准间",
+      "price": 300,
+      "status": "free",
+      "checkInDate": null,
+      "checkOutDate": null,
+      "guestName": null,
+      "idCardNumber": null
+    },
+    {
+      "id": "8",
+      "number": "204",
+      "type": "总统房",
+      "price": 800,
+      "status": "dirty",
+      "checkInDate": null,
+      "checkOutDate": null,
+      "guestName": null,
+      "idCardNumber": null
+    },
+    {
+      "id": "9",
+      "number": "301",
+      "type": "豪华间",
+      "price": 500,
+      "status": "occupied",
+      "checkInDate": "2024-01-16",
+      "checkOutDate": "2024-01-22",
+      "guestName": "王五",
+      "idCardNumber": "110101199001013456"
+    },
+    {
+      "id": "10",
+      "number": "302",
+      "type": "标准间",
+      "price": 300,
+      "status": "free",
+      "checkInDate": null,
+      "checkOutDate": null,
+      "guestName": null,
+      "idCardNumber": null
+    },
+    {
+      "id": "11",
+      "number": "303",
+      "type": "总统房",
+      "price": 800,
+      "status": "maintenance",
+      "checkInDate": null,
+      "checkOutDate": null,
+      "guestName": null,
+      "idCardNumber": null
+    },
+    {
+      "id": "12",
+      "number": "304",
+      "type": "豪华间",
+      "price": 500,
+      "status": "free",
+      "checkInDate": null,
+      "checkOutDate": null,
+      "guestName": null,
+      "idCardNumber": null
+    }
+  ],
+  "total": 12
+}
